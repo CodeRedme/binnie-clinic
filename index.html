@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Binnie Clinic 🐰 | Cute STAY-Coded Period Tracker</title>
 <meta name="description" content="Binnie Clinic is a cute, STAY-coded period & cycle diary made for Stray Kids fans — log entries, track moods and symptoms, get gentle self-care tips, and see your next period estimate.">
 <link rel="canonical" href="https://binnie-clinic.vercel.app/">
@@ -25,8 +25,7 @@
 <meta property="og:image" content="https://binnie-clinic.vercel.app/icon-512.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Baloo+2:wght@500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cropperjs@1.6.2/dist/cropper.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Baloo+2:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
     --pink-bg: #FFF7EF;
@@ -428,68 +427,42 @@
   .install-text p{ font-size:.78rem; color:var(--muted); margin:2px 0 0; }
   #installActionBtn{ flex:none; min-width:auto; padding:9px 16px; font-size:.8rem; }
 
-  /* ---------- STAY ID teaser ---------- */
-  .stayid-teaser{
-    background:linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
-    color:#fff; border-radius:20px; padding:18px 20px; margin-bottom:22px; text-align:center;
-  }
-  .stayid-teaser-badge{ font-size:.7rem; font-weight:700; letter-spacing:.5px; opacity:.9; margin-bottom:6px; }
-  .stayid-teaser-title{ font-family:'Baloo 2', sans-serif; font-weight:800; font-size:1.15rem; margin-bottom:6px; }
-  .stayid-teaser-img{
-    display:block; width:100%; max-width:340px; margin:4px auto 12px; border-radius:12px;
-    box-shadow:0 8px 20px rgba(0,0,0,.18);
-  }
-  .stayid-teaser-text{ font-size:.82rem; line-height:1.5; opacity:.95; margin:0 0 14px; }
-  .stayid-teaser button{ background:#fff; color:var(--accent-dark); min-width:auto; padding:10px 20px; }
-  .stayid-teaser button:hover{ background:var(--soft); }
 
-  /* ---------- STAY ID generator ---------- */
-  .stayid-preview-wrap{ margin-top:20px; }
-  .stayid-card-stage{ display:flex; justify-content:center; container-type: inline-size; }
-
-  /* ---------- STAY ID photo crop modal ---------- */
-  .crop-stage{ width:100%; height:300px; background:#1a1216; border-radius:14px; overflow:hidden; margin-top:2px; }
-  .crop-stage img{ display:block; max-width:100%; }
-  .cropper-view-box, .cropper-face{ border-radius:0; }
-  #stayIdCropConfirm, #stayIdCropCancel{ flex:1; }
-
-  .stayid-card{
-    position:relative; width:100%; max-width:520px; aspect-ratio:1659/948;
-    border-radius:16px; overflow:hidden; font-family:'Fredoka', sans-serif;
-    box-shadow:0 10px 26px rgba(0,0,0,.18);
-    background-image:url('/stayid-card-bg.png'); background-size:cover; background-position:center;
-  }
-
-  /* --- front: everything decorative is baked into the background image now —
-     these are just the live overlays that sit on top of it --- */
-  .stayid-photo-overlay{
-    position:absolute; left:3.2%; top:13.5%; width:24.3%; height:45.5%;
-    border-radius:6px; overflow:hidden;
-  }
-  .stayid-photo-overlay img{ width:100%; height:100%; object-fit:cover; display:block; }
-  .stayid-name-overlay{
-    position:absolute; left:34.5%; top:46.5%; width:59%; height:7.5%;
-    display:flex; align-items:center; padding:0 1%;
-    font-family:'Baloo 2', sans-serif; font-weight:700; color:#5C3A4A;
-    text-transform:uppercase; overflow:hidden; white-space:nowrap; text-overflow:ellipsis;
-    font-size:13px; font-size:3.6cqw;
-  }
-  .stayid-patch{ position:absolute; background:#FCD8EA; }
-  .stayid-date-overlay{
-    position:absolute; left:36.5%; top:76.5%; width:19%; height:8%;
-    display:flex; align-items:center;
-    font-family:'Fredoka', sans-serif; font-weight:600; color:#7A2E52;
-    font-size:11px; font-size:3cqw;
-  }
-  .stayid-code-overlay{
-    position:absolute; left:67.5%; top:79.5%; width:17%; height:6%;
-    display:flex; align-items:center;
-    font-family:'Courier New', monospace; font-weight:700; color:#7A2E52; letter-spacing:.5px;
-    font-size:10px; font-size:2.7cqw;
-  }
+  /* ---------- v2.0 seafoam skins ---------- */
+  body[data-theme="light"][data-skin="seafoam"]{ --bg:#B9DDD4; --card:#FFF9F4; --soft:#EDE7F8; --accent:#CE7BA0; --accent-dark:#A85A80; --text:#3A2A3C; --muted:#6A5668; --border:#E6D5DC; }
+  body[data-theme="light"][data-skin="lavender"]{ --bg:#E4DAF5; --card:#FFFBFF; --soft:#F0E9FB; --accent:#9B7FD1; --accent-dark:#6F55A8; --text:#32283F; --muted:#625876; --border:#DDD2F0; }
+  body[data-theme="light"][data-skin="sky"]{ --bg:#CFE6F5; --card:#FBFEFF; --soft:#E6F2FA; --accent:#5D9CCB; --accent-dark:#3F7AA8; --text:#22303D; --muted:#566677; --border:#CFE0EC; }
+  .wrap{ padding-bottom:130px !important; }
+  .bc-tab-hidden{ display:none !important; }
+  .bc-nav{ position:fixed; left:50%; transform:translateX(-50%); bottom:calc(12px + env(safe-area-inset-bottom,0px)); width:min(94vw,560px); display:flex; gap:4px; padding:8px; background:var(--card); border:1px solid var(--border); border-radius:26px; box-shadow:0 8px 28px rgba(0,0,0,.18); z-index:60; }
+  .bc-nav button{ flex:1; min-width:0; width:auto; margin:0; background:transparent; color:var(--muted); border:0; border-radius:18px; padding:8px 2px; font-size:.68rem; font-weight:600; display:flex; flex-direction:column; align-items:center; gap:2px; box-shadow:none; transform:none; cursor:pointer; }
+  .bc-nav button span{ font-size:1.3rem; line-height:1; }
+  .bc-nav button:hover{ background:var(--soft); transform:none; filter:none; }
+  .bc-nav button.on, .bc-nav button.on:hover{ background:var(--accent); color:#fff; }
+  .bc-nav button:focus-visible, .bc-chip:focus-visible{ outline:3px solid var(--accent-dark); outline-offset:2px; }
+  .bc-chips{ display:flex; flex-wrap:wrap; gap:8px; margin-top:6px; }
+  .bc-chip{ background:var(--soft); color:var(--text); border:2px solid transparent; border-radius:999px; padding:7px 13px; font-size:.82rem; font-weight:600; min-width:0; width:auto; box-shadow:none; cursor:pointer; display:inline-block; }
+  .bc-chip[aria-pressed="true"]{ background:var(--accent); color:#fff; }
+  .bc-day{ font-family:'Baloo 2',sans-serif; font-weight:800; color:var(--accent-dark); margin:16px 0 6px; }
+  .bc-entry{ background:var(--soft); border-radius:14px; padding:12px 14px; margin-bottom:8px; }
+  .bc-meta{ font-size:.8rem; font-weight:700; color:var(--accent-dark); margin-bottom:4px; }
+  .bc-text{ white-space:pre-wrap; font-size:.9rem; line-height:1.55; color:var(--text); }
+  .bc-actions{ display:flex; gap:8px; margin-top:8px; }
+  .bc-actions button{ min-width:auto; padding:6px 12px; font-size:.75rem; }
+  .bc-profile{ display:flex; align-items:center; gap:12px; margin-bottom:6px; }
+  .bc-badge{ width:54px; height:54px; border-radius:50%; background:var(--soft); display:flex; align-items:center; justify-content:center; font-size:1.9rem; flex:none; }
+  .bc-hexrow{ display:flex; gap:10px; align-items:center; }
+  .bc-hexrow input[type=color]{ width:52px; height:44px; padding:2px; border-radius:10px; flex:none; }
+  .bc-swatches{ display:flex; flex-wrap:wrap; gap:8px; margin:12px 0; }
+  .bc-swatches button{ width:32px; height:32px; min-width:0; padding:0; border-radius:50%; border:2px solid var(--card); box-shadow:0 0 0 1px var(--border); }
+  .bc-preview{ display:flex; align-items:center; gap:12px; padding:12px; background:var(--soft); border-radius:14px; }
+  .bc-check{ display:flex; align-items:center; gap:8px; font-size:.85rem; margin-top:12px; }
+  .bc-check input{ width:auto; }
+  .bc-calm *, .bc-calm *::before, .bc-calm *::after{ animation:none !important; transition:none !important; }
+  @media (prefers-reduced-motion:reduce){ *, *::before, *::after{ animation:none !important; transition:none !important; } }
 </style>
 </head>
-<body data-theme="light">
+<body data-theme="light" data-skin="seafoam">
 
 <div class="bg-pattern" id="bgPattern"></div>
 <div class="bg-theme-layer" id="bgThemeLayer"></div>
@@ -504,30 +477,22 @@
   <h1 class="title"><img class="title-icon" src="/icon-192.png" alt="Binnie Clinic"> Binnie Clinic</h1>
   <p class="subtitle" id="subtitle">a lil STAY-coded diary for your cycle · created by Tulika (@minberrydiary) 💗</p>
 
-  <div class="dwaekki-bubble" id="dwaekkiBubble">
+  <div class="dwaekki-bubble" id="dwaekkiBubble" data-tab="today binnie">
     <img src="/icon-192.png" alt="Dwaekki">
     <div><b>Dwaekki:</b> <span id="dwaekkiText">STAY! You're here!! 🐰</span></div>
   </div>
 
-  <div class="night-banner" id="nightBanner">
+  <div class="night-banner" id="nightBanner" data-tab="today">
     <b>🌙 Night Clinic is open.</b> You've done enough for today. Rest is allowed. 🐰💗
   </div>
 
-  <div class="install-card" id="installCard" style="display:none;">
+  <div class="install-card" id="installCard" data-tab="today me" style="display:none;">
     <div class="install-icon">📲</div>
     <div class="install-text">
       <b>Install Binnie Clinic</b>
       <p>Keep your little clinic on your phone 💗</p>
     </div>
     <button type="button" class="secondary" id="installActionBtn">Install 🐰</button>
-  </div>
-
-  <div class="stayid-teaser">
-    <div class="stayid-teaser-badge">🆕 NEW AT BINNIE CLINIC</div>
-    <div class="stayid-teaser-title">🪪 The STAY ID System</div>
-    <img class="stayid-teaser-img" src="/stayid-card-preview.png" alt="Preview of the Binnie Clinic STAY ID card">
-    <p class="stayid-teaser-text">Create your very own fictional Binnie Clinic STAY ID card — with your name &amp; photo. Fan-made, not a real ID! 💗</p>
-    <button type="button" id="stayIdTeaserBtn">Get My STAY ID →</button>
   </div>
 
   <div class="help-row">
@@ -540,7 +505,7 @@
   </div>
 
   <!-- WELCOME CHECK-IN -->
-  <div class="card">
+  <div class="card" data-tab="today">
     <div class="section-label">🩷 Welcome back, STAY!</div>
     <p class="welcome-text">Binnie Clinic is your little space to check in, track your cycle, and take a moment for yourself.</p>
     <div class="checkin-label">How are you feeling today?</div>
@@ -556,7 +521,16 @@
   </div>
 
   <!-- STATS + PREDICTION -->
-  <div class="card">
+
+  <div class="card" data-tab="today">
+    <div class="section-label">✨ Quick log</div>
+    <div class="btn-row">
+      <button type="button" data-go="cycle">📅 Log period</button>
+      <button type="button" class="secondary" data-go="diary">📖 Write diary</button>
+    </div>
+  </div>
+
+  <div class="card" data-tab="today">
     <div class="section-label">📊 Your Stats</div>
     <div class="stats-grid">
       <div class="stat"><div class="num" id="statStreak">0</div><div class="lbl">entries logged</div></div>
@@ -582,7 +556,7 @@
   </div>
 
   <!-- DR BINNIE -->
-  <div class="card">
+  <div class="card" data-tab="today">
     <div class="section-label">🩺 Dr. Binnie's Corner</div>
     <div class="binnie-card">
       <div class="binnie-avatar"><img src="/icon-192.png" alt="Dr. Binnie"></div>
@@ -603,7 +577,7 @@
   </div>
 
   <!-- LOG ENTRY -->
-  <div class="card">
+  <div class="card" data-tab="cycle">
     <div class="section-label">📅 Log Today</div>
 
     <label class="field">📅 Period Start Date</label>
@@ -650,49 +624,12 @@
   </div>
 
   <!-- ENTRIES -->
-  <div class="card" id="entriesCard" style="display:none;">
-    <div class="section-label">📋 My Clinic Diary</div>
+  <div class="card" id="entriesCard" data-tab="cycle" style="display:none;">
+    <div class="section-label">📋 My Cycle Log</div>
     <div class="diary-lock-note">🔒 Stored on this device only — never uploaded anywhere</div>
     <div id="entriesList"></div>
   </div>
 
-  <!-- STAY ID CARD -->
-  <div class="card" id="stayIdSection">
-    <div class="section-label">🪪 STAY ID Card</div>
-
-    <label class="field" style="margin-top:0;">Your Name</label>
-    <input type="text" id="stayIdName" maxlength="20" placeholder="ENTER YOUR NAME">
-
-    <label class="field">Upload Photo</label>
-    <input type="file" id="stayIdPhoto" accept="image/png,image/jpeg,image/webp">
-    <p class="hint">Pick a photo and you'll get to drag &amp; zoom it into place before it goes on your ID 🐰</p>
-
-    <div class="stayid-preview-wrap">
-      <div class="stayid-card-stage">
-        <!-- FRONT -->
-        <div class="stayid-card stayid-front" id="stayIdFront">
-          <div class="stayid-photo-overlay" id="stayIdPhotoBox"></div>
-          <div class="stayid-name-overlay" id="stayIdCardName"></div>
-          <div class="stayid-patch" style="left:36%; top:76%; width:20%; height:9%;"></div>
-          <div class="stayid-date-overlay" id="stayIdCardDate">DD/MM/YYYY</div>
-          <div class="stayid-patch" style="left:66.5%; top:79%; width:18.5%; height:7%;"></div>
-          <div class="stayid-code-overlay" id="stayIdCardCode">BC-STAY-XXXX</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="btn-row">
-      <button type="button" id="stayIdSaveBtn">🖨️ Save STAY ID</button>
-      <button type="button" class="secondary" id="stayIdShareBtn">📤 Share</button>
-      <button type="button" class="ghost" id="stayIdResetBtn">Reset</button>
-    </div>
-    <p class="hint">Sharing opens your phone's share sheet — pick Instagram, TikTok, or YouTube from there 💗 On desktop it just downloads the image so you can upload it yourself.</p>
-  </div>
-
-  <!-- SELF CARE -->
-  <div class="card">
-    <div class="section-label">🌸 Period Self-Care Tips (SKZ style)</div>
-    <div style="font-size:.9rem; line-height:2;">
       • Listen to "Slump" and cry it out 😭<br>
       • Heat pad + hoodie = comfort 🔥<br>
       • Hydrate like Hyunjin hydrates his skin 💧<br>
@@ -702,7 +639,76 @@
   </div>
 
   <!-- SHIP MATCH GAME -->
-  <div class="card">
+  <!-- ===== DIARY TAB ===== -->
+  <div class="card" id="diaryCard" data-tab="diary">
+    <div class="section-label">📖 My Diary</div>
+    <p class="hint" id="diaryPrompt" style="margin-top:0;"></p>
+    <label class="field">Date</label>
+    <input type="date" id="diaryDate">
+    <label class="field">Mood</label>
+    <div class="bc-chips" id="diaryMoods"></div>
+    <label class="field">Symptoms (optional)</label>
+    <div class="bc-chips" id="diarySyms"></div>
+    <label class="field">Your note</label>
+    <textarea id="diaryText" rows="4" maxlength="2000" placeholder="Write whatever feels true today 💗"></textarea>
+    <div class="btn-row">
+      <button type="button" id="diarySave">Save entry 💗</button>
+      <button type="button" class="ghost" id="diaryCancel" style="display:none;">Cancel edit</button>
+    </div>
+    <div class="diary-lock-note">🔒 Stored on this device only, never uploaded anywhere</div>
+  </div>
+  <div class="card" data-tab="diary">
+    <div class="section-label">🕰️ Timeline</div>
+    <div id="diaryList"></div>
+  </div>
+
+  <!-- ===== ME TAB ===== -->
+  <div id="meTools" data-tab="me"></div>
+  <div class="card" data-tab="me">
+    <div class="section-label">💗 Clinic Profile</div>
+    <div class="bc-profile"><div class="bc-badge" id="profBadge">🐷</div><div><b id="profHello">Your Clinic Profile</b><div class="hint" style="margin:2px 0 0;">A nickname is perfect. No real details needed.</div></div></div>
+    <label class="field">Display name (optional)</label>
+    <input type="text" id="profName" maxlength="20" placeholder="Your nickname">
+    <label class="field">Your mascot</label>
+    <div class="bc-chips" id="profMascots"></div>
+    <div class="btn-row"><button type="button" id="profSave">Save profile 💗</button></div>
+  </div>
+  <div class="card" data-tab="me">
+    <div class="section-label">🎨 Colors</div>
+    <label class="field" style="margin-top:0;">Palette</label>
+    <div class="bc-chips" id="skinChips"></div>
+    <label class="field">Custom accent color</label>
+    <div class="bc-hexrow">
+      <input type="color" id="hexPicker" value="#ce7ba0" aria-label="Pick a color">
+      <input type="text" id="hexText" maxlength="7" placeholder="#CE7BA0" aria-label="HEX color">
+    </div>
+    <div class="bc-swatches" id="swatches"></div>
+    <div class="bc-preview"><button type="button">Sample button</button><span class="bc-chip" aria-pressed="true">Selected</span></div>
+    <p class="hint" id="contrastNote"></p>
+    <div class="btn-row">
+      <button type="button" class="secondary" id="fixContrast">Make it readable</button>
+      <button type="button" class="ghost" id="resetColors">Reset</button>
+    </div>
+  </div>
+  <div class="card" data-tab="me">
+    <div class="section-label">🔒 Your data &amp; comfort</div>
+    <p class="hint" style="margin-top:0;">Everything lives on this device only. Back it up so you never lose it 💗</p>
+    <div class="btn-row">
+      <button type="button" id="exportBtn">⬇️ Export backup</button>
+      <button type="button" class="secondary" id="importBtn">⬆️ Import backup</button>
+    </div>
+    <input type="file" id="importFile" accept="application/json,.json" style="display:none;">
+    <p class="hint">Importing replaces what's on this device with the backup file.</p>
+    <label class="bc-check"><input type="checkbox" id="calmToggle"> Reduce motion &amp; animations</label>
+  </div>
+
+  <!-- ===== BINNIE TAB EXTRA ===== -->
+  <div class="card" data-tab="binnie">
+    <div class="section-label">🐚 Binnie's Room</div>
+    <p class="hint" style="margin:0;">A cozy room with wallpapers, decorations and little collectibles is coming soon. 🌊</p>
+  </div>
+
+  <div class="card" data-tab="binnie">
     <div class="section-label">💌 Ship Match</div>
     <p class="ship-hint">Drag two bubbles together — if it's meant to be, they'll pull in close. If not... they're bouncing right back apart 😭</p>
     <div class="ship-arena" id="shipArena"></div>
@@ -716,6 +722,14 @@
 </div>
 
 <div class="toast" id="toast">Saved! 💾</div>
+
+<nav class="bc-nav" id="bcNav" aria-label="Main">
+  <button type="button" data-go="today"><span>🏠</span>Today</button>
+  <button type="button" data-go="cycle"><span>📅</span>Cycle</button>
+  <button type="button" data-go="diary"><span>📖</span>Diary</button>
+  <button type="button" data-go="binnie"><span>🐰</span>Binnie</button>
+  <button type="button" data-go="me"><span>💗</span>Me</button>
+</nav>
 
 <!-- HELP MODAL -->
 <div class="modal-overlay" id="helpOverlay">
@@ -851,32 +865,23 @@
       <div class="connect-card-title">🐰 Binnie Corner</div>
       <p class="connect-text"><b>Binnie Clinic <span id="connectVersionTag"></span></b></p>
       <div class="connect-changelog">
-        <b>✨ What's new — v1.9.8</b>
+        <b>✨ What's new — v2.0.0</b>
         <ul>
-          <li>💗 STAY ID card redesigned again — baby pink heart-scallop border, bow &amp; star details, now uses a real designed graphic as the card face for a truer look</li>
+          <li>🧭 New bottom navigation: Today, Cycle, Diary, Binnie and Me</li>
+          <li>📖 Personal Diary with moods, symptoms, notes, editing and a timeline</li>
+          <li>🌊 New seafoam &amp; rose look, plus a custom color picker with a readability check</li>
+          <li>💗 Clinic Profile with your nickname and a mascot</li>
+          <li>💾 Export &amp; import a backup of everything on your device</li>
+          <li>🐢 Reduce motion option</li>
         </ul>
-        <b>✨ v1.9.7</b>
+        <b>✨ v1.9.9</b>
         <ul>
-          <li>🎀 Brand new STAY ID card look — hot pink card with a lace scallop trim top &amp; bottom, star badge, serif details</li>
-        </ul>
-        <b>✨ v1.9.6</b>
-        <ul>
-          <li>🖼️ Added a real preview picture of the STAY ID card to the teaser up top</li>
-        </ul>
-        <b>✨ v1.9.5</b>
-        <ul>
-          <li>🪪 STAY ID Card now mirrors the real SKZ ID exactly — just Name &amp; Photo to fill in, everything else is fixed print</li>
-        </ul>
-        <b>✨ v1.9.4</b>
-        <ul>
-          <li>🖼️ Drag-&amp;-zoom photo cropping when you upload your STAY ID picture, just like a real ID kiosk</li>
-          <li>🪪 Simplified the STAY ID card — removed the Bias field and the flip-to-back side, added a STAY Since field instead</li>
+          <li>🧹 Spring clean — the STAY ID card has been retired so Binnie Clinic can get ready for something new 💗</li>
+          <li>⚡ Lighter &amp; faster to load, with fewer things to download</li>
+          <li>🔒 Your entries, name and settings are untouched and still stored only on your device</li>
         </ul>
         <b>✨ v1.9.2</b>
         <ul>
-          <li>🪪 STAY ID Card — make a fictional Binnie Clinic ID with your name &amp; photo, save or share it</li>
-          <li>🐰 Closer-to-mockup card design — bunny badge, shooting-star flourish, holographic star sticker</li>
-          <li>🛠️ Fixed a bug where saving/sharing the STAY ID card could cut off or distort the card image</li>
           <li>📲 Install Binnie Clinic — a proper install button (with iPhone instructions too)</li>
           <li>🔔 Smart Reminders — optional period, self-care &amp; daily check-in reminders</li>
           <li>🐰 Dwaekki Reactions — Dwaekki now reacts to your visits, entries, time of day &amp; settings</li>
@@ -945,23 +950,6 @@
   </div>
 </div>
 
-<!-- STAY ID PHOTO CROP MODAL -->
-<div class="modal-overlay" id="stayIdCropOverlay">
-  <div class="modal">
-    <h2>🖼️ Adjust Your Photo</h2>
-    <div class="modal-sub">Drag to move it around, scroll or pinch to zoom — get it looking just right. 💗</div>
-    <div class="crop-stage">
-      <img id="stayIdCropImg" src="" alt="Photo to crop">
-    </div>
-    <div class="btn-row" style="margin-top:16px;">
-      <button type="button" class="secondary" id="stayIdCropCancel">Cancel</button>
-      <button type="button" id="stayIdCropConfirm">Use This Photo 🐰</button>
-    </div>
-  </div>
-</div>
-
-<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/cropperjs@1.6.2/dist/cropper.min.js" defer></script>
 <script>
   // ---------------- background emoji pattern (chick / strawberry / cheese) ----------------
   const emojiSet = ['🐤','🐥','🍓','🧀','🍡'];
@@ -1282,7 +1270,7 @@
   helpOverlay.addEventListener('click', (e)=>{ if(e.target === helpOverlay) helpOverlay.classList.remove('show'); });
 
   // ---------------- app version ----------------
-  const APP_VERSION = 'v1.9.8';
+  const APP_VERSION = 'v2.0.0';
   document.getElementById('versionTag').textContent = APP_VERSION;
   document.getElementById('connectVersionTag').textContent = APP_VERSION;
 
@@ -1834,210 +1822,171 @@
 
     document.getElementById('closeIosInstall').addEventListener('click', ()=> iosOverlay.classList.remove('show'));
     iosOverlay.addEventListener('click', (e)=>{ if(e.target === iosOverlay) iosOverlay.classList.remove('show'); });
-
-    document.getElementById('stayIdTeaserBtn').addEventListener('click', ()=>{
-      document.getElementById('stayIdSection').scrollIntoView({ behavior:'smooth', block:'start' });
-    });
   })();
 
-  // ================= STAY ID CARD =================
+  // ================= v2.0: tabs, diary, profile, colors, backup =================
   (function(){
-    const nameInput = document.getElementById('stayIdName');
-    const photoInput = document.getElementById('stayIdPhoto');
+    const $=id=>document.getElementById(id), body=document.body;
+    const toast=m=>{ if(typeof showToast==='function') showToast(m); };
+    const jget=(k,d)=>{ try{ const r=localStorage.getItem(k); return r?JSON.parse(r):d; }catch(e){ return d; } };
+    const jset=(k,v)=>{ try{ localStorage.setItem(k,JSON.stringify(v)); return true; }catch(e){ return false; } };
+    const sget=k=>{ try{ return localStorage.getItem(k); }catch(e){ return null; } };
+    const sset=(k,v)=>{ try{ localStorage.setItem(k,v); }catch(e){} };
+    const today=()=>{ const d=new Date(); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); };
+    const el=(t,c,x)=>{ const e=document.createElement(t); if(c) e.className=c; if(x!=null) e.textContent=x; return e; };
 
-    const cardName = document.getElementById('stayIdCardName');
-    const cardDate = document.getElementById('stayIdCardDate');
-    const cardCode = document.getElementById('stayIdCardCode');
-    const photoBox = document.getElementById('stayIdPhotoBox');
-
-    const frontEl = document.getElementById('stayIdFront');
-
-    function generateID(){
-      return 'BC-STAY-' + Math.floor(1000 + Math.random() * 9000);
-    }
-    cardCode.textContent = generateID();
-
-    const today = new Date();
-    const dd = String(today.getDate()).padStart(2, '0');
-    const mm = String(today.getMonth() + 1).padStart(2, '0');
-    cardDate.textContent = `${dd}/${mm}/${today.getFullYear()}`;
-
-    nameInput.addEventListener('input', ()=>{
-      cardName.textContent = nameInput.value.trim().toUpperCase();
-    });
-
-    // ---------- photo upload + crop ----------
-    const cropOverlay = document.getElementById('stayIdCropOverlay');
-    const cropImg = document.getElementById('stayIdCropImg');
-    const cropConfirmBtn = document.getElementById('stayIdCropConfirm');
-    const cropCancelBtn = document.getElementById('stayIdCropCancel');
-    let cropper = null;
-
-    function closeCropModal(){
-      cropOverlay.classList.remove('show');
-      if(cropper){ cropper.destroy(); cropper = null; }
-      cropImg.removeAttribute('src');
-    }
-
-    photoInput.addEventListener('change', ()=>{
-      const file = photoInput.files[0];
-      if(!file) return;
-      const reader = new FileReader();
-      reader.onload = (event)=>{
-        cropImg.src = event.target.result;
-        cropOverlay.classList.add('show');
-        cropImg.onload = ()=>{
-          if(typeof Cropper === 'undefined'){
-            // cropper library still loading — just use the photo as-is
-            photoBox.innerHTML = `<img src="${event.target.result}" alt="Your photo">`;
-            closeCropModal();
-            return;
-          }
-          if(cropper) cropper.destroy();
-          const boxRect = photoBox.getBoundingClientRect();
-          const aspect = (boxRect.width && boxRect.height) ? (boxRect.width / boxRect.height) : (3/4);
-          cropper = new Cropper(cropImg, {
-            aspectRatio: aspect,
-            viewMode: 1,
-            dragMode: 'move',
-            autoCropArea: 1,
-            background: false,
-            guides: false,
-            highlight: false,
-            center: false,
-            cropBoxMovable: false,
-            cropBoxResizable: false,
-            toggleDragModeOnDblclick: false,
-          });
-        };
-      };
-      reader.readAsDataURL(file);
-    });
-
-    cropConfirmBtn.addEventListener('click', ()=>{
-      if(!cropper) return;
-      const canvas = cropper.getCroppedCanvas({ width: 640, imageSmoothingQuality: 'high' });
-      const dataUrl = canvas.toDataURL('image/png');
-      photoBox.innerHTML = `<img src="${dataUrl}" alt="Your photo">`;
-      closeCropModal();
-    });
-
-    cropCancelBtn.addEventListener('click', ()=>{
-      if(!photoBox.querySelector('img')){ photoInput.value = ''; }
-      closeCropModal();
-    });
-
-    cropOverlay.addEventListener('click', (e)=>{
-      if(e.target === cropOverlay) cropCancelBtn.click();
-    });
-
-    document.getElementById('stayIdResetBtn').addEventListener('click', ()=>{
-      nameInput.value = '';
-      photoInput.value = '';
-      cardName.textContent = '';
-      cardDate.textContent = `${dd}/${mm}/${today.getFullYear()}`;
-      photoBox.innerHTML = '';
-      cardCode.textContent = generateID();
-      showToast('Reset ✨');
-    });
-
-    // the on-screen card uses CSS container-query units (cqw) so it scales
-    // nicely at any width. But html-to-image clones the card in isolation to
-    // rasterize it, and that clone doesn't reliably carry the container
-    // context with it — which is why the exported PNG was coming out with
-    // wildly oversized/misplaced text. Fix: right before capture, compute
-    // exactly what each cqw value resolves to at the card's *actual current*
-    // pixel width, and bake that in as a plain inline px value (no cqw left
-    // for the export step to misinterpret). Restored right after.
-    const STAYID_CQW_MAP = [
-      ['.stayid-name-overlay', 'fontSize', 3.6],
-      ['.stayid-date-overlay', 'fontSize', 3],
-      ['.stayid-code-overlay', 'fontSize', 2.7],
-    ];
-    function lockCqwSizing(cardEl){
-      const widthPx = cardEl.getBoundingClientRect().width;
-      const unit = widthPx / 100;
-      const restores = [];
-      STAYID_CQW_MAP.forEach(([sel, prop, val])=>{
-        cardEl.querySelectorAll(sel).forEach(node=>{
-          restores.push([node, prop, node.style[prop]]);
-          node.style[prop] = (val * unit) + 'px';
+    // chip rows (single or multi select); sel is a Set of labels
+    function chipRow(box,items,multi,sel,onChange){
+      box.textContent='';
+      items.forEach(label=>{
+        const b=el('button','bc-chip',label); b.type='button'; b.setAttribute('aria-pressed',sel.has(label));
+        b.addEventListener('click',()=>{
+          if(multi){ sel.has(label)?sel.delete(label):sel.add(label); }
+          else { const was=sel.has(label); sel.clear(); if(!was) sel.add(label); }
+          box.querySelectorAll('.bc-chip').forEach(c=>c.setAttribute('aria-pressed',sel.has(c.textContent)));
+          if(onChange) onChange();
         });
+        box.appendChild(b);
       });
-      return function unlock(){
-        restores.forEach(([node, prop, old])=>{ node.style[prop] = old; });
-      };
     }
 
-    // capture one face at its exact on-screen size, so nothing can silently
-    // reflow or expand past the card's visible edge in the exported image
-    async function captureFace(el){
-      if(document.fonts && document.fonts.ready){ try{ await document.fonts.ready; }catch(e){} }
-      const prevDisplay = el.style.display;
-      const prevWidth = el.style.width;
-      const prevHeight = el.style.height;
-      el.style.display = 'flex';
-      const rect = el.getBoundingClientRect();
-      el.style.width = rect.width + 'px';
-      el.style.height = rect.height + 'px';
-      const unlock = lockCqwSizing(el);
+    // ---- move help/settings/connect rows into the Me tab ----
+    const meBox=$('meTools');
+    ['.help-row','.footer-row'].forEach(q=>{ const n=document.querySelector(q); if(n) meBox.appendChild(n); });
+
+    // ---- tabs ----
+    const nav=$('bcNav');
+    function showTab(t){
+      document.querySelectorAll('[data-tab]').forEach(n=>n.classList.toggle('bc-tab-hidden',!n.dataset.tab.split(' ').includes(t)));
+      nav.querySelectorAll('button').forEach(b=>{ const on=b.dataset.go===t; b.classList.toggle('on',on); if(on) b.setAttribute('aria-current','page'); else b.removeAttribute('aria-current'); });
+      window.scrollTo(0,0);
+      try{ sessionStorage.setItem('bcTab',t); }catch(e){}
+    }
+    document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.go)));
+
+    // ---- diary ----
+    const DIARY_KEY='binnieClinicDiary';
+    const MOODS=['😊 Good','🥰 Soft','😐 Meh','🥺 Low','😤 Irritable','😴 Tired'];
+    const SYMS=['Cramps','Headache','Bloating','Back pain','Cravings','Acne','Nausea','Low energy'];
+    const PROMPTS=['What made today feel a little softer?','One thing your body did for you today?','What do you need more of this week?','Write a note to future you.','What is one small win?','How did you rest today?','Who or what made you smile?'];
+    let diary=jget(DIARY_KEY,[]); if(!Array.isArray(diary)) diary=[];
+    let editId=null, armed=null; const selMood=new Set(), selSyms=new Set();
+    const buildChips=()=>{ chipRow($('diaryMoods'),MOODS,false,selMood); chipRow($('diarySyms'),SYMS,true,selSyms); };
+    const fmt=ds=>{ const [y,m,d]=ds.split('-').map(Number); return new Date(y,m-1,d).toLocaleDateString(undefined,{weekday:'short',day:'numeric',month:'short',year:'numeric'}); };
+    function resetForm(){ editId=null; $('diaryDate').value=today(); $('diaryText').value=''; selMood.clear(); selSyms.clear(); buildChips(); $('diaryCancel').style.display='none'; $('diarySave').textContent='Save entry 💗'; }
+    function renderDiary(){
+      const box=$('diaryList'); box.textContent='';
+      if(!diary.length){ box.appendChild(el('p','hint','Nothing here yet. Your first page is waiting 🌱')); return; }
+      let last='';
+      [...diary].sort((a,b)=>b.date.localeCompare(a.date)||b.ts-a.ts).forEach(e=>{
+        if(e.date!==last){ box.appendChild(el('div','bc-day',fmt(e.date))); last=e.date; }
+        const c=el('div','bc-entry');
+        const meta=[e.mood].concat(e.symptoms||[]).filter(Boolean).join(' · ');
+        if(meta) c.appendChild(el('div','bc-meta',meta));
+        if(e.text) c.appendChild(el('div','bc-text',e.text));
+        const row=el('div','bc-actions');
+        const ed=el('button','ghost','✏️ Edit'); ed.type='button';
+        ed.addEventListener('click',()=>{
+          editId=e.id; $('diaryDate').value=e.date; $('diaryText').value=e.text||''; selMood.clear(); selSyms.clear();
+          if(e.mood) selMood.add(e.mood); (e.symptoms||[]).forEach(x=>selSyms.add(x)); buildChips();
+          $('diaryCancel').style.display=''; $('diarySave').textContent='Update entry 💗'; $('diaryCard').scrollIntoView({behavior:'smooth'});
+        });
+        const del=el('button','ghost','🗑️ Delete'); del.type='button';
+        del.addEventListener('click',()=>{
+          if(armed!==e.id){ armed=e.id; del.textContent='Tap again to delete'; setTimeout(()=>{ if(armed===e.id){ armed=null; del.textContent='🗑️ Delete'; } },3000); return; }
+          diary=diary.filter(x=>x.id!==e.id); jset(DIARY_KEY,diary); armed=null; if(editId===e.id) resetForm(); renderDiary(); toast('Entry deleted 🐰');
+        });
+        row.appendChild(ed); row.appendChild(del); c.appendChild(row); box.appendChild(c);
+      });
+    }
+    $('diarySave').addEventListener('click',()=>{
+      const text=$('diaryText').value.trim(), mood=[...selMood][0]||'', symptoms=[...selSyms], date=$('diaryDate').value||today();
+      if(!text&&!mood&&!symptoms.length){ toast('Write a little or pick a mood first 🐰'); return; }
+      if(editId) diary=diary.map(x=>x.id===editId?Object.assign({},x,{date,mood,symptoms,text}):x);
+      else diary.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),date,mood,symptoms,text,ts:Date.now()});
+      if(!jset(DIARY_KEY,diary)){ toast("Couldn't save, storage looks full 😿"); return; }
+      resetForm(); renderDiary(); toast('Saved to your diary 📖💗');
+    });
+    $('diaryCancel').addEventListener('click',resetForm);
+    $('diaryDate').max=today();
+    const doy=Math.floor((new Date()-new Date(new Date().getFullYear(),0,0))/86400000);
+    $('diaryPrompt').textContent='💭 '+PROMPTS[doy%PROMPTS.length];
+    resetForm(); renderDiary();
+
+    // ---- profile ----
+    const PROF_KEY='binnieClinicProfile', NAME='binnieClinicName';
+    const MASCOTS=['🐺 Wolf Chan','🐰 Leebit','🐷 Dwaekki','🥟 Jiniret','🐿️ Han Quokka','🐥 BbokAri','🐶 PuppyM','🦊 FoxI.Ny'];
+    const prof=jget(PROF_KEY,{mascot:'🐷 Dwaekki'}); const selM=new Set([prof.mascot]);
+    function paintProfile(){ $('profBadge').textContent=(prof.mascot||'🐷').split(' ')[0]; $('profHello').textContent=(sget(NAME)||'').trim()||'Your Clinic Profile'; }
+    chipRow($('profMascots'),MASCOTS,false,selM);
+    $('profName').value=(sget(NAME)||'').trim();
+    $('profSave').addEventListener('click',()=>{
+      sset(NAME,$('profName').value.trim()); prof.mascot=[...selM][0]||prof.mascot; jset(PROF_KEY,prof); paintProfile(); toast('Profile saved 💗 Your greeting updates next time you open the app');
+    });
+    paintProfile();
+
+    // ---- colors ----
+    const ACC_KEY='binnieClinicAccent', SKIN_KEY='binnieClinicSkin';
+    const SKINS={'🌊 Seafoam Rose':'seafoam','🌸 Classic Pink':'classic','💜 Lavender':'lavender','🩵 Sky':'sky'};
+    const SWATCHES=['#CE7BA0','#D9648A','#9B7FD1','#5D9CCB','#4FA38F','#E08A5B','#B5526B','#6B6FB5'];
+    const hexOk=h=>/^#[0-9a-fA-F]{6}$/.test(h);
+    const lum=h=>{ const c=[1,3,5].map(i=>{ const v=parseInt(h.substr(i,2),16)/255; return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4); }); return .2126*c[0]+.7152*c[1]+.0722*c[2]; };
+    const ratio=(a,b)=>{ const A=lum(a),B=lum(b); return (Math.max(A,B)+.05)/(Math.min(A,B)+.05); };
+    const shade=(h,f)=>'#'+[1,3,5].map(i=>Math.round(parseInt(h.substr(i,2),16)*f).toString(16).padStart(2,'0')).join('');
+    let curAcc='';
+    function note(){
+      const n=$('contrastNote');
+      if(!curAcc){ n.textContent='Using the palette colors 💗'; $('fixContrast').style.display='none'; return; }
+      const r=ratio(curAcc,'#ffffff');
+      n.textContent=r>=4.5?('✅ Nice and readable (contrast '+r.toFixed(1)+':1)'):('⚠️ White text on this color may be hard to read (contrast '+r.toFixed(1)+':1). Try "Make it readable".');
+      $('fixContrast').style.display=r>=4.5?'none':'';
+    }
+    function applyAccent(h,save){
+      curAcc=h||'';
+      if(h){ body.style.setProperty('--accent',h); body.style.setProperty('--accent-dark',shade(h,.8)); $('hexPicker').value=h.toLowerCase(); $('hexText').value=h.toUpperCase(); }
+      else { body.style.removeProperty('--accent'); body.style.removeProperty('--accent-dark'); $('hexText').value=''; }
+      if(save){ if(h) sset(ACC_KEY,h); else { try{ localStorage.removeItem(ACC_KEY); }catch(e){} } }
+      note();
+    }
+    const selSkin=new Set();
+    function setSkin(key,save){
+      body.dataset.skin=key; selSkin.clear(); Object.keys(SKINS).forEach(l=>{ if(SKINS[l]===key) selSkin.add(l); });
+      chipRow($('skinChips'),Object.keys(SKINS),false,selSkin,()=>{ const l=[...selSkin][0]; if(l) setSkin(SKINS[l],true); else setSkin(key,true); });
+      if(save) sset(SKIN_KEY,key);
+    }
+    SWATCHES.forEach(h=>{ const b=el('button'); b.type='button'; b.style.background=h; b.setAttribute('aria-label','Use '+h); b.addEventListener('click',()=>applyAccent(h,true)); $('swatches').appendChild(b); });
+    $('hexPicker').addEventListener('input',e=>applyAccent(e.target.value,true));
+    $('hexText').addEventListener('input',e=>{ let v=e.target.value.trim(); if(v&&v[0]!=='#') v='#'+v; if(hexOk(v)) applyAccent(v,true); else if(v.length>=7) $('contrastNote').textContent='Use 6 digits like #CE7BA0'; });
+    $('fixContrast').addEventListener('click',()=>{ let h=curAcc,n=0; while(h&&ratio(h,'#ffffff')<4.5&&n++<40) h=shade(h,.94); if(h) applyAccent(h,true); });
+    $('resetColors').addEventListener('click',()=>{ applyAccent('',true); setSkin('seafoam',true); toast('Colors reset 🌊'); });
+    setSkin(sget(SKIN_KEY)||'seafoam',false);
+    const savedAcc=sget(ACC_KEY); applyAccent(hexOk(savedAcc||'')?savedAcc:'',false);
+
+    // ---- calm mode ----
+    const CALM='binnieClinicCalm';
+    $('calmToggle').checked=sget(CALM)==='1'; body.classList.toggle('bc-calm',$('calmToggle').checked);
+    $('calmToggle').addEventListener('change',e=>{ body.classList.toggle('bc-calm',e.target.checked); sset(CALM,e.target.checked?'1':'0'); });
+
+    // ---- backup / restore ----
+    $('exportBtn').addEventListener('click',()=>{
+      const data={}; for(let i=0;i<localStorage.length;i++){ const k=localStorage.key(i); if(k&&k.startsWith('binnieClinic')) data[k]=localStorage.getItem(k); }
+      const blob=new Blob([JSON.stringify({app:'binnie-clinic',exported:new Date().toISOString(),data},null,2)],{type:'application/json'});
+      const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='binnie-clinic-backup-'+today()+'.json';
+      document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href),1500); toast('Backup downloaded 💾');
+    });
+    $('importBtn').addEventListener('click',()=>$('importFile').click());
+    $('importFile').addEventListener('change',async e=>{
+      const f=e.target.files[0]; if(!f) return;
       try{
-        return await htmlToImage.toCanvas(el, { pixelRatio: 3, backgroundColor: null, cacheBust: true });
-      } finally {
-        unlock();
-        el.style.display = prevDisplay;
-        el.style.width = prevWidth;
-        el.style.height = prevHeight;
-      }
-    }
-
-    function downloadCanvas(canvas, filename){
-      const link = document.createElement('a');
-      link.download = filename;
-      link.href = canvas.toDataURL('image/png');
-      link.click();
-    }
-
-    document.getElementById('stayIdSaveBtn').addEventListener('click', async ()=>{
-      if(typeof htmlToImage === 'undefined'){
-        showToast("🐰 Still loading — give it a sec and try again!");
-        return;
-      }
-      try{
-        const frontCanvas = await captureFace(frontEl);
-        downloadCanvas(frontCanvas, 'binnie-clinic-stay-id.png');
-        showToast('Saved! Ready to share 🐰💗');
-      }catch(e){
-        showToast("🐰 Couldn't save that — try again?");
-      }
+        const j=JSON.parse(await f.text()); if(j.app!=='binnie-clinic'||typeof j.data!=='object'||!j.data) throw new Error('bad');
+        let n=0; Object.keys(j.data).forEach(k=>{ if(k.startsWith('binnieClinic')&&typeof j.data[k]==='string'){ localStorage.setItem(k,j.data[k]); n++; } });
+        toast('Restored '+n+' items ✨'); setTimeout(()=>location.reload(),900);
+      }catch(err){ toast("That doesn't look like a Binnie Clinic backup 🐰"); }
+      e.target.value='';
     });
 
-    document.getElementById('stayIdShareBtn').addEventListener('click', async ()=>{
-      if(typeof htmlToImage === 'undefined'){
-        showToast("🐰 Still loading — give it a sec and try again!");
-        return;
-      }
-      let frontCanvas;
-      try{
-        frontCanvas = await captureFace(frontEl);
-      }catch(e){
-        showToast("🐰 Couldn't put that together — try again?");
-        return;
-      }
-
-      frontCanvas.toBlob(async (blob)=>{
-        if(!blob) return;
-        const file = new File([blob], 'binnie-clinic-stay-id.png', { type: 'image/png' });
-        if(navigator.canShare && navigator.canShare({ files: [file] })){
-          try{
-            await navigator.share({ files: [file], title: 'My Binnie Clinic STAY ID', text: 'Made my STAY ID on Binnie Clinic! 🐰💗' });
-            return;
-          }catch(e){ /* cancelled — fall through to download */ }
-        }
-        downloadCanvas(frontCanvas, 'binnie-clinic-stay-id.png');
-        showToast('Saved! Now upload it to Insta/TikTok/YouTube from your gallery 🐰💗');
-      }, 'image/png');
-    });
+    let startTab='today'; try{ startTab=sessionStorage.getItem('bcTab')||'today'; }catch(e){}
+    showTab(startTab);
   })();
 </script>
 </body>

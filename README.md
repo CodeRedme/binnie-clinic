@@ -51,10 +51,21 @@ Visit [binnie-clinic.vercel.app](https://binnie-clinic.vercel.app/) on your phon
 
 Every deploy bumps the cache version in `sw.js` (`CACHE_NAME`) and the version tag in `index.html` (`APP_VERSION`). When you have an older cached version open and a new one ships, you'll see an "Update now" banner — tap it to refresh to the latest version.
 
-Current version: **v1.9.1**
+Current version: **v2.0.0**
 
-### v1.9.0 — The STAY ID & Install Update
-- 🪪 STAY ID Card — a fictional Binnie Clinic ID with name, photo & bias, front + back design, save as a printable PNG or share via the native share sheet
+### v2.0.0 — The Diary & Theme Update
+- 🧭 Bottom navigation: Today, Cycle, Diary, Binnie, Me
+- 📖 Personal Diary (mood, symptoms, notes, edit/delete, timeline)
+- 🌊 Seafoam & rose visual system, custom HEX color picker with contrast check, palette presets
+- 💗 Clinic Profile (nickname + mascot), reduce-motion option
+- 💾 Export / import backup. Existing entries and settings are preserved
+
+### v1.9.9 — The Spring Clean Update
+- 🧹 Retired the STAY ID card (generator, photo crop, save/share) and its image assets
+- ⚡ Removed the extra libraries and font it needed, so the app loads lighter
+- 🔒 Existing entries, name and settings are untouched
+
+### v1.9.0 — The Install Update
 - 📲 Install Binnie Clinic — install button with a native prompt on Android/desktop and step-by-step Add to Home Screen instructions on iOS
 
 ### v1.8.0 — The Little Reminder Update
