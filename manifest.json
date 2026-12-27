@@ -1,7 +1,7 @@
 {
   "name": "Binnie Clinic",
   "short_name": "Binnie Clinic",
-  "description": "A STAY-coded period diary and cycle tracker with Dr. Binnie's self-care tips.",
+  "description": "A private cycle diary with customizable themes, flow and symptom tracking, estimates, and a teen-friendly health library.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
@@ -23,3 +23,5 @@
     }
   ]
 }
+
+

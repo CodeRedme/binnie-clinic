@@ -1,73 +1,21 @@
-# 🐰 Binnie Clinic
+# Binnie Clinic v2.4.0
 
-A cute, STAY-coded period & cycle diary — made for Stray Kids fans, named after Seo Changbin.
+Tulika's fan-made menstrual cycle diary, updated with a complete visual customization system while preserving local data and existing clinic features.
 
-**Live app:** [binnie-clinic.vercel.app](https://binnie-clinic.vercel.app/)
+## Features
 
----
+- Home with cycle status, daily mood check-in, compact cycle summary, period logging shortcut, and Dwaekki greeting.
+- Calendar with an interactive SVG cycle-day ring and a monthly calendar using shared cycle calculations.
+- Day, Night, and automatic local-time modes.
+- Binnie Pink plus Minsung, Seungbin, Hyunlix, and ChanIN palettes, each with light and dark variants.
+- Custom background, card, accent, button, logged-period, and phase colours; solid, gradient, or subtle pattern backgrounds; live preview and reset.
+- Health Library, period prep, reminders, Connect Corners, cycle insights, diary, mood and symptom tracking.
+- JSON backup and restore, PWA install support, and offline cache.
 
-## What it does
+Cycle dates and phase timing are estimates based on recorded dates. They cannot confirm ovulation or diagnose a health condition. The app does not show fertility percentages or safe days.
 
-Binnie Clinic is a lightweight period-tracking web app with a Stray Kids twist. No sign-up, no backend, no ads — everything is stored locally on your own device.
+Diary entries and appearance preferences stay in local browser storage. JSON backups include appearance preferences when exported from v2.4.0; older backups remain importable.
 
-- 📅 **Log entries** — period start date, period length, cycle length, mood, symptoms, and notes
-- 🔮 **Cycle prediction** — estimates your next period based on your last logged entry
-- 📊 **Stats** — entries logged, average cycle length, most common mood
-- 🩺 **Dr. Binnie's Corner** — a rotating deck of gentle, SKZ-flavored self-care tips
-- 🌸 **Self-care tips** — period comfort tips with a Stray Kids spin
-- 💌 **Ship Match mini-game** — drag member bubbles together and see who's meant to be
-- 🌓 **Light/dark mode**
-- 🎨 **Background picker** — choose from Classic, Piggy, Bunny, Binnie, or Puppy wallpapers
-- 👋 **Personal greeting** — the app takes your name and greets you around the site
-- 📖 **Help modal** — a no-pressure explainer on periods, cycles, and when to see a doctor
-- 📲 **Installable PWA** — works offline once installed, with automatic update prompts when a new version ships
+## Run locally
 
-## Tech stack
-
-Just one HTML file, one CSS block, and vanilla JS — no build step, no framework, no dependencies.
-
-- HTML / CSS / JavaScript
-- `localStorage` for all data (entries, name, theme — nothing ever leaves your device)
-- Service worker for offline support + PWA installability
-- Hosted on [Vercel](https://vercel.com)
-
-## Running it locally
-
-Since there's no build step, you just need to serve the folder:
-
-```bash
-git clone https://github.com/CodeRedme/binnie-clinic.git
-cd binnie-clinic
-npx serve .
-```
-
-Then open the local URL it gives you. (Opening `index.html` directly as a `file://` won't register the service worker — serve it over `http://` or `https://`.)
-
-## Installing as an app
-
-Visit [binnie-clinic.vercel.app](https://binnie-clinic.vercel.app/) on your phone or desktop and use your browser's "Install app" / "Add to Home Screen" option. Once installed, it works offline and takes up about 269 KB of storage.
-
-## Versioning & updates
-
-Every deploy bumps the cache version in `sw.js` (`CACHE_NAME`) and the version tag in `index.html` (`APP_VERSION`). When you have an older cached version open and a new one ships, you'll see an "Update now" banner — tap it to refresh to the latest version.
-
-Current version: **v1.9.1**
-
-### v1.9.0 — The STAY ID & Install Update
-- 🪪 STAY ID Card — a fictional Binnie Clinic ID with name, photo & bias, front + back design, save as a printable PNG or share via the native share sheet
-- 📲 Install Binnie Clinic — install button with a native prompt on Android/desktop and step-by-step Add to Home Screen instructions on iOS
-
-### v1.8.0 — The Little Reminder Update
-- 🔔 Smart Reminders — optional, opt-in period / self-care / daily check-in notifications
-- 🐰 Dwaekki Reactions — Dwaekki now reacts to first visits, long absences, time of day, entries, and reminder settings
-- 🍓 Connect Corners — creator info, socials, and a "what's new" changelog
-
-## Disclaimer
-
-This is a fan-made project and is **not affiliated with, endorsed by, or connected to JYP Entertainment or Stray Kids** in any way. Health information in the app is general guidance, not medical advice — for anything that worries you, please see a doctor or gynecologist.
-
-## Credits
-
-Created by **Tulika Soni** ([@minberrydiary](https://instagram.com/minberrydiary)) 🌷 × STAY project 💗
-
-© 2026 Binnie Clinic
+Serve this folder on localhost or a static HTTPS host. Local file URLs do not support PWA installation or service workers. No build system or framework is required.

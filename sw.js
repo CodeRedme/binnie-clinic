@@ -1,8 +1,10 @@
 // Bump this on every deploy so the browser knows a new version exists.
 // Old caches (anything not matching CACHE_NAME) get wiped in 'activate' below.
-const CACHE_NAME = 'binnie-clinic-v20';
+const CACHE_NAME = 'binnie-clinic-v25';
 
 const STATIC_ASSETS = [
+  '/',
+  '/index.html',
   '/icon-192.png',
   '/icon-512.png',
   '/apple-touch-icon.png',
@@ -11,8 +13,6 @@ const STATIC_ASSETS = [
   '/bg-penguin.png',
   '/bg-puppy.png',
   '/bg-piggy.png',
-  '/stayid-card-preview.png',
-  '/stayid-card-bg.png'
 ];
 
 self.addEventListener('install', (event) => {
@@ -57,3 +57,4 @@ self.addEventListener('fetch', (event) => {
     caches.match(req).then((cached) => cached || fetch(req))
   );
 });
+
